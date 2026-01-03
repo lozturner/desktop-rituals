@@ -1,0 +1,31 @@
+{
+  "name": "press-show-desktop",
+  "display_name": "PRESS / Show Desktop Button",
+  "description": "Toggles Windows Show Desktop functionality. Minimizes all open windows to reveal the desktop when executed.",
+  "version": "1.0.0",
+  "author": "lozturner",
+  "drawing_source": "Miro board - hand-drawn PRESS button with 'show desktop' label",
+  "trigger": "manual",
+  "tags": [
+    "desktop",
+    "window-management",
+    "minimize",
+    "windows"
+  ],
+  "platform": "Windows 10/11",
+  "requirements": [
+    "PowerShell 5.1 or higher",
+    "Windows user32.dll (standard)"
+  ],
+  "files": {
+    "action": "action.ps1",
+    "icon": "icon.png",
+    "metadata": "meta.json"
+  },
+  "usage": {
+    "manual": ".\\action.ps1",
+    "startup": "Add to launcher/Run-All-On-Login.ps1"
+  },
+  "created": "2026-01-03",
+  "last_updated": "2026-01-03"
+}
